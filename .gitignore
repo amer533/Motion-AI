@@ -1,0 +1,15 @@
+# Data files
+data/
+rawSensorData_train.mat
+rawSensorData_test.mat
+
+# MATLAB temporary files
+*.asv
+*.m~
+
+# Archives
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
